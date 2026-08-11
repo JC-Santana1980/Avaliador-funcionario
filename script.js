@@ -1,7 +1,7 @@
 function avaliarFuncionario(){
-    let nome = document.getElementById("nome").value 
-    let anos = document.getElementById("anos").value
-    let salario = document.getElementById("salario").value 
+    let nome = document.getElementById("nome").value
+    let anos = Number(document.getElementById("anos").value)
+    let salario = Number(document.getElementById("salario").value) 
     
     let nivel;
     let bonus;
